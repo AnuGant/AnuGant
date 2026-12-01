@@ -1,28 +1,163 @@
-# Hi, I'm Anusha 👋
 
-Program Manager leading QA strategy, governance, and enterprise delivery — currently building towards AI-fluent program leadership. Also founder of [Terra Tones Apparel](https://terratonesapparel.com), a sustainable loungewear brand — which turns out to be its own crash course in supply chains, customer empathy, and decision-making under uncertainty.
+# Hi, I'm Anusha.
 
-I use AI as a working partner in delivery, not just as a code generator — and I try to be explicit about *how*, not just claim that I do.
+### Think. Design. Build. Evolve.
 
----
+I work at the intersection of technology, enterprise delivery,
+artificial intelligence and product innovation.
 
-### 🧭 What I'm building, one deliberately small project at a time
+A Program Manager by profession, an entrepreneur by experience,
+and a builder by curiosity.
 
-I learn a layer of the stack by hand-building something real in it — with AI as an instructor, not an autopilot — and writing down where the line between "AI did this" and "I did this" actually sat. This is that track record, in order.
-
-**✅ 01 — CI/CD & the full SDLC** · [Task Tracker](https://github.com/AnuGant/task-tracker)
-Code → Local → Git → GitHub → AWS → CI/CD → Automatic Deployment, end to end. Real infrastructure (AWS), a real pipeline (GitHub Actions), a real security incident handled correctly (a credential briefly exposed, revoked and rotated immediately), and a same-day pivot when the original AWS deployment path was discontinued mid-project.
-📄 [How AI was actually used in it](https://github.com/AnuGant/task-tracker/blob/main/docs/AI-ASSISTED-DEVELOPMENT.md) — the model/agent, what was delegated vs. kept strictly human, and why the line sat where it did.
-
-**🔜 02 — AI-assisted engineering** · *up next*
-Going deeper on agentic workflows and where AI actually earns a seat in the delivery process versus where it doesn't.
+Exploring how human intent, intelligent systems and engineering
+discipline can transform complex problems into meaningful solutions.
 
 ---
 
-### On AI in delivery
+## Product & Engineering Portfolio
 
-I think the interesting question isn't *whether* a leader uses AI — it's *where they draw the line* between what gets delegated to it and what stays a human decision with human hands on it. That's a governance call, not a technical one, and I try to make it explicit in my own work rather than leave it implied.
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<h2>S U T R A</h2>
+
+<i>AI, Interwoven.</i>
+
+<br><br>
+
+<b>ENGINEERING INTELLIGENCE</b>
+
+<p>
+An independent initiative exploring AI-native engineering,
+spec-driven development, agentic orchestration and
+intelligent engineering workflows.
+</p>
+
+<sub>Product Initiative · In Development</sub>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<h2>C E N T R A</h2>
+
+<i>Beyond Visibility.</i>
+
+<br><br>
+
+<b>DECISION INTELLIGENCE</b>
+
+<p>
+Exploring how fragmented program information can be
+transformed into prioritized, meaningful and
+evidence-backed decisions.
+</p>
+
+<sub>Product Concept · Exploration Stage</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top" align="center">
+
+<h2>PRISM AI</h2>
+
+<i>Research & Discovery</i>
+
+<br><br>
+
+<b>RESEARCH INTELLIGENCE</b>
+
+<p>
+A collaboratively developed multi-agent research
+application for information discovery, claim verification,
+evidence synthesis and cited insights.
+</p>
+
+<sub>Python · LangGraph · OpenAI · Tavily · Streamlit</sub>
+
+<br><br>
+
+<a href="https://github.com/AnuGant/prism-ai">
+View Repository →
+</a>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<h2>Task Tracker</h2>
+
+<i>From Code to Cloud</i>
+
+<br><br>
+
+<b>ENGINEERING FOUNDATIONS</b>
+
+<p>
+An end-to-end exploration of full-stack application
+development, cloud infrastructure, continuous
+integration and automated deployment.
+</p>
+
+<sub>JavaScript · Node.js · AWS · GitHub Actions</sub>
+
+<br><br>
+
+<sub>Full-Stack Engineering Project</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
-📫 Let's connect: [LinkedIn](https://www.linkedin.com/in/anushag19/)
+## Areas of Exploration
+
+| Artificial Intelligence | Product & Engineering |
+| :--- | :--- |
+| Agentic AI | AI-Native Product Development |
+| Multi-Agent Systems | Spec-Driven Engineering |
+| Retrieval-Augmented Generation | Full-Stack Development |
+| Intelligent Workflow Orchestration | Cloud Engineering & DevSecOps |
+| Program & Decision Intelligence | Enterprise System Integrations |
+| Context-Aware Intelligence | Intelligent Quality Engineering |
+| Responsible AI | Engineering Governance |
+
+---
+
+## Engineering Philosophy
+
+> AI as a collaborator, not an autopilot.
+>
+> Complexity belongs in the engineering, not the experience.
+>
+> Intelligence with accountability.
+>
+> Architecture before unnecessary complexity.
+>
+> Build with purpose. Validate with evidence.
+
+I believe meaningful engineering is not defined by the number
+of technologies we use, but by the problems we solve,
+the decisions we make and the outcomes we enable.
+
+---
+
+## Beyond Technology
+
+Entrepreneurship, creativity, product thinking and a belief
+that meaningful innovation begins with curiosity.
+
+Founder of **Terra Tones Apparel**.
+
+---
+
+<div align="center">
+
+### Curiosity is the starting point.
+### Engineering is the journey.
+
+<i>Think. Design. Build. Evolve.</i>
+
+</div>
